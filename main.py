@@ -12,7 +12,7 @@ LINES = [
     "THE SUBSTITUTE",
     "You're the substitute teacher, and the class has already voted: you won't survive the day.",
     "In the first 30 seconds you read the seating chart, pick one kid to win over, and teach a lesson from three random objects on the desk.",
-    "Every class is a new 30-kid ecosystem with its own alliances, grudges and rumors; kids you befriend join your faction and defend you tomorrow, and the quiet kid who really runs the room is never the same one twice.",
+    "Allies and grudges carry into the next class: the kid you won over defends you tomorrow, the one you crossed rallies others against you — and the quiet kid who really runs the room is never the same twice.",
 ]
 
 ENTRY = "\n".join(LINES)
